@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Settlement close reconciliation</title>
+  <link rel="stylesheet" href="report.css">
+  <script src="evidence/result.js" defer></script>
+  <script src="report.js" defer></script>
+</head>
+<body>
+  <header class="mast">
+    <div class="wrap mast-inner"><span class="mark"><span class="icon" aria-hidden="true">≋</span> Settlement review</span>
+      <span class="fixture">Fictional merchant data</span></div>
+  </header>
+  <main class="wrap">
+    <header class="hero">
+      <div><p class="eyebrow">September and October 2026 closes</p><h1>Settlement reconciliation</h1>
+        <p>Orders, processor payouts, and bank deposits reconciled by reference and cutoff.</p></div>
+      <label class="choose">Review version<select id="profile"><option value="corrected">Corrected review</option><option value="baseline">Baseline with holds</option></select></label>
+    </header>
+    <p id="error" role="alert" hidden></p>
+    <section class="metrics" id="metrics" aria-label="Verified settlement metrics"></section>
+    <div class="layout">
+      <section class="panel" aria-labelledby="bridge-heading">
+        <div class="panel-head"><div><h2 id="bridge-heading">Settlement and bank bridge</h2>
+          <p>USD amounts with each month-end cutoff applied</p></div></div>
+        <table>
+          <thead><tr><th scope="col">Measure</th><th scope="col" class="number">September</th><th scope="col" class="number">October</th></tr></thead>
+          <tbody id="bridge"></tbody>
+        </table>
+        <div id="cutoff-note" class="callout"></div>
+      </section>
+      <section class="panel" aria-labelledby="controls-heading">
+        <div class="panel-head"><div><h2 id="controls-heading">Exceptions and recovery</h2><p>Checks with direct effects on what cleared</p></div></div>
+        <div id="controls" class="controls"></div>
+      </section>
+    </div>
+    <footer><span id="scope"></span><a href="evidence/result.json">Inspect evidence by reference</a></footer>
+  </main>
+</body>
+</html>

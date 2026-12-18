@@ -1,0 +1,24 @@
+{
+  "browser": "Chromium 160.0.8195.19",
+  "mode": "file:// offline --disable-gpu",
+  "dimensions": [
+    2880,
+    1800
+  ],
+  "checks": [
+    "default corrected view",
+    "actual corrected KPIs",
+    "bank clears by cutoff",
+    "net pending includes signed unissued fees",
+    "specific order attribution shown",
+    "unknown bank reference shown",
+    "desktop layout fits",
+    "baseline shows held cash",
+    "baseline payout hold by cutoff",
+    "mobile layout fits",
+    "mobile bridge visible",
+    "no external requests",
+    "no JavaScript errors",
+    "high-resolution screenshot"
+  ]
+}
