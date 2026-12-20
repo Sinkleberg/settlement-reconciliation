@@ -1,5 +1,7 @@
 # Settlement reconciliation
 
+![Two corrected payout allocations raise verified October deposits from 361 to 721 dollars while posted deposits stay fixed.](evidence/cover.png)
+
 [Open the offline report](report.html) · [View the buyer preview](evidence/settlement-review.png) · [Inspect the recorded evidence](evidence/result.json)
 
 This Python and SQLite example reconciles fictional order records, processor activity, remittance details, payout exports, and independent bank deposits. The review uses exact cents and payout references at the September and October 2026 cutoffs.
